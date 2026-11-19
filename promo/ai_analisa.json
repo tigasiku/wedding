@@ -1,0 +1,163 @@
+{
+    "posting": {
+        "ringkasan": "Konten Tips memiliki jangkauan rata-rata 105 dan interaksi per jangkauan 2,69%, lebih baik dari rata-rata umum akun. Namun, 0 simpan dan 0 DM menunjukkan konten belum memicu aksi nyata atau nilai jangka panjang bagi calon klien.",
+        "terbaik": [
+            {
+                "apa": "Postingan Tips di Selasa 20 Okt (feed, 01.20)",
+                "bukti": "Jangkauan 516, 4 bagikan, 14 kunjungan profil",
+                "kenapa": "Satu-satunya posting dengan jangkauan >500 dan kunjungan profil signifikan, menandakan waktu larut malam di hari Selasa efektif untuk konten edukasi."
+            },
+            {
+                "apa": "Format Feed untuk konten Tips",
+                "bukti": "Rata-rata jangkauan feed 66 vs story 33; interaksi per jangkauan feed 5,07% vs story 0%",
+                "kenapa": "Feed jauh lebih baik dalam menghasilkan interaksi dan kunjungan profil dibandingkan story untuk konten ini."
+            }
+        ],
+        "terlemah": [
+            {
+                "apa": "Konten Tips di Story (Senin 16 Nov & Minggu 8 Nov)",
+                "bukti": "Jangkauan 27-28, 0 interaksi, 0 kunjungan profil",
+                "perbaikan": "Hentikan penggunaan story untuk konten Tips utama. Pindahkan ke feed atau reels agar bisa dijangkau orang baru dan disimpan."
+            },
+            {
+                "apa": "Kekosongan aksi (Simpan & DM)",
+                "bukti": "Total 0 simpan dan 0 DM dari 6 postingan Tips",
+                "perbaikan": "Tambahkan CTA (Call to Action) jelas di caption atau akhir video, misalnya 'Simpan untuk referensi' atau 'Kirim DM untuk cek ketersediaan'."
+            }
+        ],
+        "pola": [
+            "Hari Selasa adalah hari terbaik untuk konten Tips dengan rata-rata jangkauan 240 dan 9 bagikan.",
+            "Jam larut malam (21.00-04.00) menghasilkan jangkauan tertinggi (rata-rata 196) dan kunjungan profil (14 klik) dibanding jam pagi\/sore.",
+            "Format Feed menghasilkan interaksi per jangkauan 5,07%, jauh lebih baik dari Story (0%) untuk konten edukasi."
+        ],
+        "jam_saran": "",
+        "aksi": [
+            "Ganti format konten Tips dari Story ke Feed atau Reels mulai minggu ini.",
+            "Tambahkan CTA 'Simpan' dan 'DM' di setiap konten Tips untuk meningkatkan konversi.",
+            "Fokus posting Tips di hari Selasa jam 21.00 karena data menunjukkan performa terbaik di slot ini."
+        ],
+        "ide": [
+            {
+                "hari": "Kamis",
+                "jenis": "tips",
+                "format": "feed",
+                "ide": "3 Kesalahan Umum Desain Undangan Digital (Simpan!)"
+            },
+            {
+                "hari": "Jumat",
+                "jenis": "tips",
+                "format": "reels",
+                "ide": "Cara Cek Ketersediaan Tanggal via DM (Demo Cepat)"
+            },
+            {
+                "hari": "Sabtu",
+                "jenis": "tips",
+                "format": "feed",
+                "ide": "Tips Memilih Warna Tema yang Cocok untuk Foto Prewedding"
+            },
+            {
+                "hari": "Minggu",
+                "jenis": "tips",
+                "format": "reels",
+                "ide": "Mitos vs Fakta: Harga Undangan Website"
+            },
+            {
+                "hari": "Senin",
+                "jenis": "tips",
+                "format": "feed",
+                "ide": "Checklist 5 Hal Sebelum Kirim Undangan ke Tamu"
+            },
+            {
+                "hari": "Selasa",
+                "jenis": "tips",
+                "format": "reels",
+                "ide": "Cara Membuat Undangan Terasah Personal (Fitur Pesan Suara)"
+            },
+            {
+                "hari": "Rabu",
+                "jenis": "tips",
+                "format": "feed",
+                "ide": "Tips Menghemat Anggaran: Paket Hemat vs Premium"
+            }
+        ],
+        "catatan_data": "Data DM dan Simpan masih 0 untuk semua jenis konten, sehingga sulit mengukur konversi langsung. Data jangkauan sangat fluktuatif (antara 0-687), menunjukkan algoritma belum stabil atau audiens kecil.",
+        "waktu": "2026-11-19 12:07"
+    },
+    "corong": {
+        "ringkasan": "Tahap Action paling bocor karena 0 klik link di IG dan 3 dari 7 pendaftar tidak mengisi sumber. Tahap Share menunjukkan pertumbuhan positif dengan 700 tamu membuka undangan (naik dari 513). Perbaikan fokus pada meningkatkan klik link dan pelacakan sumber pendaftar.",
+        "tahap": {
+            "a": {
+                "nilai": "cukup",
+                "alasan": "Jangkauan 1.977 dengan 6 konten Attention. Rasio interaksi 3,19% (63\/1977) memenuhi acuan minimal 3%, namun belum ada data perbandingan 30 hari sebelumnya."
+            },
+            "i": {
+                "nilai": "cukup",
+                "alasan": "11 konten Interest menghasilkan 25 kunjungan profil. Rasio (profil+klik)\/jangkauan = 1,26% (25\/1977), sedikit di atas acuan 1%, menunjukkan minat yang stabil."
+            },
+            "s": {
+                "nilai": "lemah",
+                "alasan": "7 konten Search tetapi 0 klik link. Orang mencari info tetapi tidak mengklik tautan pendaftaran, menunjukkan hambatan dalam transisi dari pencarian ke aksi."
+            },
+            "ac": {
+                "nilai": "lemah",
+                "alasan": "Hanya 2 konten promo\/Action. 0 klik link dari IG dan 3 dari 7 pendaftar (43%) tidak mengisi sumber. Rasio pendaftar\/(profil+klik) = 28% (7\/25), jauh di atas acuan 5%, namun konversi dari klik link ke pendaftar tidak terukur karena klik link 0."
+            },
+            "sh": {
+                "nilai": "baik",
+                "alasan": "700 tamu membuka undangan (naik 36% dari 513) dan 21 undangan dibuka. 10 bagikan di IG. Pertumbuhan kunjungan undangan dari 2.738 menjadi 5.093 menunjukkan efek viral yang kuat."
+            }
+        },
+        "bocor": "ac",
+        "temuan": [
+            "0 klik link di IG selama 30 hari terakhir, padahal ada 25 kunjungan profil. Ini menyebabkan tahap Action tidak terukur dan bocor.",
+            "3 dari 7 pendaftar (43%) tidak mengisi sumber, sehingga sulit melacak efektivitas kampanye IG.",
+            "Tahap Share tumbuh signifikan: tamu membuka undangan naik dari 513 menjadi 700, dan kunjungan undangan naik dari 2.738 menjadi 5.093.",
+            "Rasio interaksi 3,19% memenuhi acuan, tetapi 0 simpan menunjukkan konten kurang 'save-worthy' untuk referensi jangka panjang.",
+            "Hanya 2 konten Action dalam 30 hari terakhir, terlalu sedikit untuk mendorong konversi dibandingkan 11 konten Interest."
+        ],
+        "aksi": [
+            {
+                "judul": "Tambahkan CTA Klik Link di Bio",
+                "langkah": "Ubah bio IG dengan teks 'Klik Link di Bio untuk Cek Harga & Demo'. Pastikan link bio mengarah ke halaman \/regis yang jelas.",
+                "tahap": "ac",
+                "prioritas": "tinggi"
+            },
+            {
+                "judul": "Wajibkan Isi Sumber Pendaftar",
+                "langkah": "Tambahkan field 'Sumber Pendaftar' (IG, Mitra, Lainnya) sebagai wajib di formulir \/regis. Hubungi 3 pendaftar yang tidak mengisi sumber untuk konfirmasi.",
+                "tahap": "ac",
+                "prioritas": "tinggi"
+            },
+            {
+                "judul": "Konten Promo dengan Link Langsung",
+                "langkah": "Buat 2 konten promo per minggu dengan CTA 'Klik Link di Bio untuk Daftar'. Gunakan format video pendek yang menunjukkan proses pendaftaran.",
+                "tahap": "ac",
+                "prioritas": "tinggi"
+            },
+            {
+                "judul": "Konten Search dengan FAQ",
+                "langkah": "Buat konten FAQ yang menjawab pertanyaan umum (harga, cara bayar, revisi) dengan CTA 'Simpan untuk referensi'. Targetkan 1 konten per minggu.",
+                "tahap": "s",
+                "prioritas": "sedang"
+            },
+            {
+                "judul": "Konten Share dengan Testimoni Video",
+                "langkah": "Minta 2 klien untuk merekam video testimoni singkat (15 detik) tentang pengalaman menggunakan undangan. Bagikan di IG Story dan Feed.",
+                "tahap": "sh",
+                "prioritas": "sedang"
+            }
+        ],
+        "jadwal": [
+            "tema",
+            "tips",
+            "faq",
+            "promo",
+            "demo",
+            "promo",
+            "testimoni"
+        ],
+        "alasan_jadwal": "Tahap Action (promo) dinaikkan dari 1 menjadi 2 hari per minggu untuk memperkuat konversi. Tahap Search (faq) ditambah 1 hari untuk membantu calon klien menemukan info. Tahap Share (testimoni) dipertahankan untuk memanfaatkan momentum pertumbuhan tamu. Kelima tahap tetap ada: Attention (tema, demo), Interest (tips), Search (faq), Action (promo x2), Share (testimoni).",
+        "catatan_data": "Perlu data 30 hari sebelumnya untuk perbandingan tren. Perlu pelacakan klik link dari IG ke website (misal UTM parameter). Perlu data simpan (save) per konten untuk mengukur nilai referensi.",
+        "waktu": "2026-11-17 02:28"
+    }
+}

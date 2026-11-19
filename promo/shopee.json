@@ -28,14 +28,14 @@
         "paket": [
             {
                 "nama": "Basic",
-                "harga": 20000,
+                "harga": 50000,
                 "coret": 0,
                 "fitur": "1 tema pilihan standar; Link personal per tamu; Musik; Galeri foto; Amplop digital & kado",
                 "pop": 0
             },
             {
                 "nama": "Premium",
-                "harga": 50000,
+                "harga": 100000,
                 "coret": 0,
                 "fitur": "Semua fitur Basic; Semua tema tersedia; RSVP & ucapan tamu; Musik & video latar; Galeri foto tak terbatas",
                 "pop": 1
@@ -238,5 +238,7 @@
             "shop": 159609806,
             "item": 55220934366
         }
-    }
+    },
+    "tentang": "",
+    "cerita": ""
 }

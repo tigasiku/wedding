@@ -38,9 +38,45 @@
     ],
     "testimoni": [
         {
-            "nama": "Sarah & Budi",
+            "nama": "Ikky & Ayu",
             "ket": "Pernikahan",
-            "teks": "Prosesnya cepat banget, sehari udah jadi! Pilihan temanya banyak, akhirnya kami dapat yang paling cocok dan hasilnya cantik sekali.",
+            "teks": "Tampilannya responsif di semua jenis HP, gak ada yang berantakan. Fitur hitung mundur (countdown) dan simpan ke Google Calendar-nya berguna banget.",
+            "sumber": ""
+        },
+        {
+            "nama": "Fachruli & Maya",
+            "ket": "Pernikahan",
+            "teks": "Revisi data gampang banget, timnya fast respon. Pas hari H, fitur peta lokasinya ngebantu banget buat tamu dari luar kota.",
+            "sumber": ""
+        },
+        {
+            "nama": "ARJUN & UMMI",
+            "ket": "Pernikahan",
+            "teks": "Harganya ramah di kantong tapi tampilannya kelihatan mewah kayak undangan mahal. Recommended banget buat yang lagi persiapan nikah!",
+            "sumber": ""
+        },
+        {
+            "nama": "Faiq & Rizqy",
+            "ket": "Pernikahan",
+            "teks": "Awalnya ragu pakai undangan digital, tapi pas lihat hasilnya langsung jatuh cinta! Desainnya elegan banget dan banyak tamu yang muji.",
+            "sumber": ""
+        },
+        {
+            "nama": "Ikky & Ayu",
+            "ket": "Pernikahan",
+            "teks": "Bikin undangan sat-set gak pakai ribet. Malam pesan, besok paginya sudah langsung jadi dan siap disebar ke grup WA keluarga.",
+            "sumber": ""
+        },
+        {
+            "nama": "Arif & Annisa",
+            "ket": "Pernikahan Polewali",
+            "teks": "templatenya bagus dan pelayanannya cepat.",
+            "sumber": ""
+        },
+        {
+            "nama": "Melisa & Arya",
+            "ket": "Pernikahan",
+            "teks": "Pelayanannya ramah dan responsif, revisi juga cepat ditanggapi. Recommended banget buat calon pengantin lain!",
             "sumber": ""
         },
         {
@@ -50,9 +86,9 @@
             "sumber": ""
         },
         {
-            "nama": "Melisa & Arya",
+            "nama": "Sarah & Budi",
             "ket": "Pernikahan",
-            "teks": "Pelayanannya ramah dan responsif, revisi juga cepat ditanggapi. Recommended banget buat calon pengantin lain!",
+            "teks": "Prosesnya cepat banget, sehari udah jadi! Pilihan temanya banyak, akhirnya kami dapat yang paling cocok dan hasilnya cantik sekali.",
             "sumber": ""
         }
     ],
@@ -84,12 +120,12 @@
     ],
     "jadwal": [
         "tema",
-        "tema",
         "tips",
-        "pilih",
-        "fitur",
         "testimoni",
-        "promo"
+        "demo",
+        "seri",
+        "promo",
+        "klien"
     ],
     "jam": "21.00",
     "posted": {
@@ -100,7 +136,16 @@
         "2026-10-30": "testimoni,demo",
         "2026-10-31": "seri,demo,faq,testimoni,tips",
         "2026-11-07": "promo,lain",
-        "2026-11-08": "lain,tips"
+        "2026-11-08": "lain,tips",
+        "2026-11-09": "lain,tips",
+        "2026-11-10": "lain",
+        "2026-11-11": "seri,tips",
+        "2026-11-13": "kenalan,lain,tips,pilih",
+        "2026-11-16": "tips",
+        "2026-11-15": "tema",
+        "2026-10-20": "tips",
+        "2026-11-17": "tema",
+        "2026-11-19": "kenalan"
     },
     "izin": {
         "1": {
@@ -158,6 +203,30 @@
         "35": {
             "anonim": 0,
             "foto": 1
+        },
+        "36": {
+            "anonim": 0,
+            "foto": 1
+        },
+        "37": {
+            "anonim": 0,
+            "foto": 1
+        },
+        "38": {
+            "anonim": 0,
+            "foto": 1
+        },
+        "40": {
+            "anonim": 0,
+            "foto": 1
+        },
+        "41": {
+            "anonim": 0,
+            "foto": 1
+        },
+        "42": {
+            "anonim": 0,
+            "foto": 1
         }
     },
     "promo": {
@@ -170,6 +239,21 @@
     "musiman": 1,
     "interaktif": [],
     "insight": {
+        "2026-10-20|tips": {
+            "jangkau": 516,
+            "tayang": 862,
+            "suka": 8,
+            "komen": 0,
+            "simpan": 0,
+            "bagikan": 4,
+            "profil": 14,
+            "ikuti": 0,
+            "f": "feed",
+            "jam": "01.20",
+            "oto": 1,
+            "mid": "18076216361475710",
+            "upd": "2026-11-16 23:01"
+        },
         "2026-10-25|pilih": {
             "jangkau": 50,
             "tayang": 169,
@@ -326,12 +410,176 @@
             "oto": 1,
             "mid": "18180156424452112",
             "upd": "2026-11-08 16:24"
+        },
+        "2026-11-08|tips": {
+            "jangkau": 27,
+            "tayang": 35,
+            "bagikan": 0,
+            "profil": 0,
+            "ikuti": 0,
+            "komen": 0,
+            "f": "story",
+            "jam": "09.00",
+            "oto": 1,
+            "mid": "18090068588302081",
+            "upd": "2026-11-10 00:08"
+        },
+        "2026-11-09|lain": {
+            "jangkau": 0,
+            "tayang": 10,
+            "suka": 2,
+            "komen": 0,
+            "simpan": 0,
+            "bagikan": 0,
+            "f": "reels",
+            "jam": "19.05",
+            "oto": 1,
+            "mid": "17955464256311729",
+            "upd": "2026-11-10 19:16"
+        },
+        "2026-11-10|lain": {
+            "jangkau": 687,
+            "tayang": 826,
+            "suka": 5,
+            "komen": 0,
+            "simpan": 0,
+            "bagikan": 4,
+            "f": "reels",
+            "jam": "19.00",
+            "oto": 1,
+            "mid": "18061219817563304",
+            "upd": "2026-11-15 15:42"
+        },
+        "2026-11-11|seri": {
+            "jangkau": 15,
+            "tayang": 56,
+            "suka": 4,
+            "komen": 0,
+            "simpan": 0,
+            "bagikan": 0,
+            "profil": 0,
+            "ikuti": 0,
+            "f": "feed",
+            "jam": "09.00",
+            "oto": 1,
+            "mid": "18149262829604815",
+            "upd": "2026-11-13 15:14"
+        },
+        "2026-11-11|tips": {
+            "jangkau": 15,
+            "tayang": 39,
+            "suka": 2,
+            "komen": 0,
+            "simpan": 0,
+            "bagikan": 0,
+            "profil": 0,
+            "ikuti": 0,
+            "f": "feed",
+            "jam": "09.00",
+            "oto": 1,
+            "mid": "17880147144568139",
+            "upd": "2026-11-15 03:30"
+        },
+        "2026-11-13|kenalan": {
+            "jangkau": 6,
+            "tayang": 9,
+            "bagikan": 0,
+            "profil": 0,
+            "ikuti": 0,
+            "komen": 0,
+            "f": "story",
+            "jam": "14.08",
+            "oto": 1,
+            "mid": "18115271729275135",
+            "upd": "2026-11-13 15:14"
+        },
+        "2026-11-13|lain": {
+            "jangkau": 43,
+            "tayang": 68,
+            "suka": 2,
+            "komen": 0,
+            "simpan": 0,
+            "bagikan": 0,
+            "f": "reels",
+            "jam": "16.00",
+            "oto": 1,
+            "mid": "18454802827192873",
+            "upd": "2026-11-15 15:42"
+        },
+        "2026-11-13|pilih": {
+            "jangkau": 26,
+            "tayang": 75,
+            "suka": 2,
+            "komen": 0,
+            "simpan": 0,
+            "bagikan": 0,
+            "profil": 0,
+            "ikuti": 0,
+            "f": "feed",
+            "jam": "16.00",
+            "oto": 1,
+            "mid": "18492151102129336",
+            "upd": "2026-11-16 23:00"
+        },
+        "2026-11-13|tips": {
+            "jangkau": 23,
+            "tayang": 104,
+            "suka": 2,
+            "komen": 0,
+            "simpan": 0,
+            "bagikan": 0,
+            "profil": 0,
+            "ikuti": 0,
+            "f": "feed",
+            "jam": "16.00",
+            "oto": 1,
+            "mid": "18094311071227333",
+            "upd": "2026-11-16 23:00"
+        },
+        "2026-11-15|tema": {
+            "jangkau": 75,
+            "tayang": 94,
+            "bagikan": 0,
+            "profil": 2,
+            "ikuti": 0,
+            "komen": 0,
+            "f": "story",
+            "jam": "17.35",
+            "oto": 1,
+            "mid": "18150484312549749",
+            "upd": "2026-11-16 23:00"
+        },
+        "2026-11-16|tips": {
+            "jangkau": 28,
+            "tayang": 35,
+            "bagikan": 0,
+            "profil": 0,
+            "ikuti": 0,
+            "komen": 0,
+            "f": "story",
+            "jam": "19.33",
+            "oto": 1,
+            "mid": "18100891196452445",
+            "upd": "2026-11-16 23:00"
+        },
+        "2026-11-17|tema": {
+            "jangkau": 134,
+            "tayang": 180,
+            "suka": 3,
+            "komen": 0,
+            "simpan": 0,
+            "bagikan": 1,
+            "f": "reels",
+            "jam": "16.05",
+            "oto": 1,
+            "mid": "18129777370944308",
+            "upd": "2026-11-19 12:02"
         }
     },
     "seriPos": {
         "mitos": {
-            "b": 0,
-            "t": "2026-10-31"
+            "b": 1,
+            "t": "2026-11-11"
         }
     },
     "rencana": {
