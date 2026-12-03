@@ -28,5 +28,29 @@
         "n1": "Bagas",
         "n2": "Hana",
         "waktu": "2026-11-11T01:23:15+08:00"
+    },
+    "raja-ampat": {
+        "slug": "nur-fiantika-reski",
+        "n1": "Naufal",
+        "n2": "Salsa",
+        "waktu": "2026-12-03T00:23:25+08:00"
+    },
+    "nawala": {
+        "slug": "idham-atirah-2026-2",
+        "n1": "Rendra",
+        "n2": "Gita",
+        "waktu": "2026-12-03T00:23:38+08:00"
+    },
+    "sampul": {
+        "slug": "idham-atirah-2026",
+        "n1": "Bima",
+        "n2": "Kirana",
+        "waktu": "2026-12-03T00:23:52+08:00"
+    },
+    "panggung": {
+        "slug": "ahmat-almisarina-2026",
+        "n1": "Akbar",
+        "n2": "Vania",
+        "waktu": "2026-12-03T00:24:08+08:00"
     }
 }
