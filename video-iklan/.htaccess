@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "\.(json|txt|wav|mp3|m4a|ogg|aac|flac|jpg|jpeg|png|webp)$">
+Require all denied
+</FilesMatch>

@@ -1,0 +1,97 @@
+Rencana adegan: hook=3.6s tema1=6.5s tema2=6.5s fitur=5.0s cta=4.8s | total 26.4 s
+[5%] Merekam tema 1/2 (Kinara) — jam virtual, tidak real-time
+[5%] Merekam tema 1/2 (Kinara)
+[6%] Merekam tema 1/2 (Kinara)
+[8%] Merekam tema 1/2 (Kinara)
+[9%] Merekam tema 1/2 (Kinara)
+[10%] Merekam tema 1/2 (Kinara)
+[11%] Merekam tema 1/2 (Kinara)
+[13%] Merekam tema 1/2 (Kinara)
+[14%] Merekam tema 1/2 (Kinara)
+[15%] Merekam tema 1/2 (Kinara)
+[17%] Merekam tema 1/2 (Kinara)
+[18%] Merekam tema 1/2 (Kinara)
+[19%] Merekam tema 1/2 (Kinara)
+[20%] Merekam tema 1/2 (Kinara)
+[22%] Merekam tema 1/2 (Kinara)
+[23%] Merekam tema 1/2 (Kinara)
+[24%] Merekam tema 1/2 (Kinara)
+[26%] Merekam tema 1/2 (Kinara)
+[27%] Merekam tema 1/2 (Kinara)
+[28%] Merekam tema 1/2 (Kinara)
+[29%] Merekam tema 1/2 (Kinara)
+[30%] Merekam tema 2/2 (Kinara Sage) — jam virtual, tidak real-time
+[30%] Merekam tema 2/2 (Kinara Sage)
+[31%] Merekam tema 2/2 (Kinara Sage)
+[33%] Merekam tema 2/2 (Kinara Sage)
+[34%] Merekam tema 2/2 (Kinara Sage)
+[35%] Merekam tema 2/2 (Kinara Sage)
+[36%] Merekam tema 2/2 (Kinara Sage)
+[38%] Merekam tema 2/2 (Kinara Sage)
+[39%] Merekam tema 2/2 (Kinara Sage)
+[40%] Merekam tema 2/2 (Kinara Sage)
+[42%] Merekam tema 2/2 (Kinara Sage)
+[43%] Merekam tema 2/2 (Kinara Sage)
+[44%] Merekam tema 2/2 (Kinara Sage)
+[45%] Merekam tema 2/2 (Kinara Sage)
+[47%] Merekam tema 2/2 (Kinara Sage)
+[48%] Merekam tema 2/2 (Kinara Sage)
+[49%] Merekam tema 2/2 (Kinara Sage)
+[51%] Merekam tema 2/2 (Kinara Sage)
+[52%] Merekam tema 2/2 (Kinara Sage)
+[53%] Merekam tema 2/2 (Kinara Sage)
+[54%] Merekam tema 2/2 (Kinara Sage)
+[56%] Menyusun video — adegan 1/5
+[57%] Menyusun video — adegan 1/5
+[57%] Menyusun video — adegan 1/5
+[58%] Menyusun video — adegan 1/5
+[59%] Menyusun video — adegan 1/5
+[60%] Menyusun video — adegan 1/5
+[60%] Menyusun video — adegan 1/5
+[61%] Menyusun video — adegan 2/5
+[62%] Menyusun video — adegan 2/5
+[63%] Menyusun video — adegan 2/5
+[63%] Menyusun video — adegan 2/5
+[64%] Menyusun video — adegan 2/5
+[65%] Menyusun video — adegan 2/5
+[66%] Menyusun video — adegan 2/5
+[66%] Menyusun video — adegan 2/5
+[67%] Menyusun video — adegan 2/5
+[68%] Menyusun video — adegan 2/5
+[69%] Menyusun video — adegan 2/5
+[69%] Menyusun video — adegan 2/5
+[70%] Menyusun video — adegan 2/5
+[71%] Menyusun video — adegan 3/5
+[72%] Menyusun video — adegan 3/5
+[72%] Menyusun video — adegan 3/5
+[73%] Menyusun video — adegan 3/5
+[74%] Menyusun video — adegan 3/5
+[75%] Menyusun video — adegan 3/5
+[75%] Menyusun video — adegan 3/5
+[76%] Menyusun video — adegan 3/5
+[77%] Menyusun video — adegan 3/5
+[78%] Menyusun video — adegan 3/5
+[78%] Menyusun video — adegan 3/5
+[79%] Menyusun video — adegan 3/5
+[80%] Menyusun video — adegan 3/5
+[81%] Menyusun video — adegan 4/5
+[82%] Menyusun video — adegan 4/5
+[82%] Menyusun video — adegan 4/5
+[83%] Menyusun video — adegan 4/5
+[84%] Menyusun video — adegan 4/5
+[85%] Menyusun video — adegan 4/5
+[85%] Menyusun video — adegan 4/5
+[86%] Menyusun video — adegan 4/5
+[87%] Menyusun video — adegan 4/5
+[88%] Menyusun video — adegan 4/5
+[88%] Menyusun video — adegan 5/5
+[89%] Menyusun video — adegan 5/5
+[90%] Menyusun video — adegan 5/5
+[91%] Menyusun video — adegan 5/5
+[91%] Menyusun video — adegan 5/5
+[92%] Menyusun video — adegan 5/5
+[93%] Menyusun video — adegan 5/5
+[94%] Menyusun video — adegan 5/5
+[94%] Menyusun video — adegan 5/5
+[100%] Selesai — /var/www/clients/client0/web26/web/uploads/video-iklan/1db92419bdc066ff/video.mp4 (26.4 dtk)
+{"ok":true,"file":"/var/www/clients/client0/web26/web/uploads/video-iklan/1db92419bdc066ff/video.mp4","durasi":26.400000000000002,"adegan":[{"jenis":"hook","mulai":0,"dur":3.6},{"jenis":"tema","mulai":3.6,"dur":6.5},{"jenis":"tema","mulai":10.1,"dur":6.5},{"jenis":"fitur","mulai":16.6,"dur":5},{"jenis":"cta","mulai":21.6,"dur":4.8}]}

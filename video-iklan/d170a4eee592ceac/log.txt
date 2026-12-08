@@ -1,0 +1,147 @@
+Rencana: total 30.0 dtk, tema berjalan 27.0 dtk, kartu penutup mulai 27.0
+[4%] Memuat tema
+[5%] Merender tema — frame demi frame
+[6%] Merender tema — frame demi frame
+[6%] Merender tema — frame demi frame
+[7%] Merender tema — frame demi frame
+[8%] Merender tema — frame demi frame
+[8%] Merender tema — frame demi frame
+[9%] Merender tema — frame demi frame
+[10%] Merender tema — frame demi frame
+[10%] Merender tema — frame demi frame
+[11%] Merender tema — frame demi frame
+[12%] Merender tema — frame demi frame
+[12%] Merender tema — frame demi frame
+[13%] Merender tema — frame demi frame
+[14%] Merender tema — frame demi frame
+[15%] Merender tema — frame demi frame
+[15%] Merender tema — frame demi frame
+[16%] Merender tema — frame demi frame
+[17%] Merender tema — frame demi frame
+[17%] Merender tema — frame demi frame
+[18%] Merender tema — frame demi frame
+[19%] Merender tema — frame demi frame
+[19%] Merender tema — frame demi frame
+[20%] Merender tema — frame demi frame
+[21%] Merender tema — frame demi frame
+[21%] Merender tema — frame demi frame
+[22%] Merender tema — frame demi frame
+[23%] Merender tema — frame demi frame
+[23%] Merender tema — frame demi frame
+[24%] Merender tema — frame demi frame
+[25%] Merender tema — frame demi frame
+[25%] Merender tema — frame demi frame
+[26%] Merender tema — frame demi frame
+[27%] Merender tema — frame demi frame
+[27%] Merender tema — frame demi frame
+[28%] Merender tema — frame demi frame
+[29%] Merender tema — frame demi frame
+[29%] Merender tema — frame demi frame
+[30%] Merender tema — frame demi frame
+[31%] Merender tema — frame demi frame
+[31%] Merender tema — frame demi frame
+[32%] Merender tema — frame demi frame
+[33%] Merender tema — frame demi frame
+[34%] Merender tema — frame demi frame
+[34%] Merender tema — frame demi frame
+[35%] Merender tema — frame demi frame
+[36%] Merender tema — frame demi frame
+[36%] Merender tema — frame demi frame
+[37%] Merender tema — frame demi frame
+[38%] Merender tema — frame demi frame
+[38%] Merender tema — frame demi frame
+[39%] Merender tema — frame demi frame
+[40%] Merender tema — frame demi frame
+[40%] Merender tema — frame demi frame
+[41%] Merender tema — frame demi frame
+[42%] Merender tema — frame demi frame
+[42%] Merender tema — frame demi frame
+[43%] Merender tema — frame demi frame
+[44%] Merender tema — frame demi frame
+[44%] Merender tema — frame demi frame
+[45%] Merender tema — frame demi frame
+[46%] Merender tema — frame demi frame
+[46%] Merender tema — frame demi frame
+[47%] Merender tema — frame demi frame
+[48%] Merender tema — frame demi frame
+[48%] Merender tema — frame demi frame
+[49%] Merender tema — frame demi frame
+[50%] Merender tema — frame demi frame
+[50%] Merender tema — frame demi frame
+[51%] Merender tema — frame demi frame
+[52%] Merender tema — frame demi frame
+[53%] Merender tema — frame demi frame
+[53%] Merender tema — frame demi frame
+[54%] Merender tema — frame demi frame
+[55%] Merender tema — frame demi frame
+[55%] Merender tema — frame demi frame
+[56%] Merender tema — frame demi frame
+[57%] Merender tema — frame demi frame
+[57%] Merender tema — frame demi frame
+[58%] Merender tema — frame demi frame
+[59%] Merender tema — frame demi frame
+[59%] Merender tema — frame demi frame
+[62%] Menyusun video
+[62%] Menyusun video — frame 0/900
+[63%] Menyusun video — frame 15/900
+[63%] Menyusun video — frame 30/900
+[64%] Menyusun video — frame 45/900
+[64%] Menyusun video — frame 60/900
+[65%] Menyusun video — frame 75/900
+[65%] Menyusun video — frame 90/900
+[66%] Menyusun video — frame 105/900
+[66%] Menyusun video — frame 120/900
+[67%] Menyusun video — frame 135/900
+[68%] Menyusun video — frame 150/900
+[68%] Menyusun video — frame 165/900
+[69%] Menyusun video — frame 180/900
+[69%] Menyusun video — frame 195/900
+[70%] Menyusun video — frame 210/900
+[70%] Menyusun video — frame 225/900
+[71%] Menyusun video — frame 240/900
+[71%] Menyusun video — frame 255/900
+[72%] Menyusun video — frame 270/900
+[72%] Menyusun video — frame 285/900
+[73%] Menyusun video — frame 300/900
+[74%] Menyusun video — frame 315/900
+[74%] Menyusun video — frame 330/900
+[75%] Menyusun video — frame 345/900
+[75%] Menyusun video — frame 360/900
+[76%] Menyusun video — frame 375/900
+[76%] Menyusun video — frame 390/900
+[77%] Menyusun video — frame 405/900
+[77%] Menyusun video — frame 420/900
+[78%] Menyusun video — frame 435/900
+[79%] Menyusun video — frame 450/900
+[79%] Menyusun video — frame 465/900
+[80%] Menyusun video — frame 480/900
+[80%] Menyusun video — frame 495/900
+[81%] Menyusun video — frame 510/900
+[81%] Menyusun video — frame 525/900
+[82%] Menyusun video — frame 540/900
+[82%] Menyusun video — frame 555/900
+[83%] Menyusun video — frame 570/900
+[83%] Menyusun video — frame 585/900
+[84%] Menyusun video — frame 600/900
+[85%] Menyusun video — frame 615/900
+[85%] Menyusun video — frame 630/900
+[86%] Menyusun video — frame 645/900
+[86%] Menyusun video — frame 660/900
+[87%] Menyusun video — frame 675/900
+[87%] Menyusun video — frame 690/900
+[88%] Menyusun video — frame 705/900
+[88%] Menyusun video — frame 720/900
+[89%] Menyusun video — frame 735/900
+[90%] Menyusun video — frame 750/900
+[90%] Menyusun video — frame 765/900
+[91%] Menyusun video — frame 780/900
+[91%] Menyusun video — frame 795/900
+[92%] Menyusun video — frame 810/900
+[92%] Menyusun video — frame 825/900
+[93%] Menyusun video — frame 840/900
+[93%] Menyusun video — frame 855/900
+[94%] Menyusun video — frame 870/900
+[94%] Menyusun video — frame 885/900
+[96%] Memasang suara
+[100%] Selesai — /var/www/clients/client0/web26/web/uploads/video-iklan/d170a4eee592ceac/video.mp4 (30.0 dtk)
+{"ok":true,"file":"/var/www/clients/client0/web26/web/uploads/video-iklan/d170a4eee592ceac/video.mp4","durasi":30}

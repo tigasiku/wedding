@@ -1,0 +1,1 @@
+{"tahap":"gagal","persen":0,"pesan":"putar-otomatis.js tidak bisa dimuat dari http://tigasiku.id (isi \"putarJs\" di job): page.addScriptTag: Error: Failed to load script at http://tigasiku.id/assets/js/putar-otomatis.js\n    at script.onerror (eval at evaluate (:370:30), <anonymous>:8:80)","waktu":1796491894000}

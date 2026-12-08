@@ -1,0 +1,138 @@
+[2%] Membaca suara
+Potongan suara: 0.00-4.91 | 5.85-8.48 | 9.16-12.18 | 12.99-16.84 | 17.57-23.30 | 23.82-27.85
+Rencana adegan: hook=5.8s tema1=6.2s tema2=6.2s tema3=6.2s fitur=6.7s cta=5.0s | total 36.1 s
+[5%] Merekam tema 1/3 (Aurora) — jam virtual, tidak real-time
+[5%] Merekam tema 1/3 (Aurora)
+[6%] Merekam tema 1/3 (Aurora)
+[7%] Merekam tema 1/3 (Aurora)
+[8%] Merekam tema 1/3 (Aurora)
+[9%] Merekam tema 1/3 (Aurora)
+[9%] Merekam tema 1/3 (Aurora)
+[10%] Merekam tema 1/3 (Aurora)
+[11%] Merekam tema 1/3 (Aurora)
+[12%] Merekam tema 1/3 (Aurora)
+[13%] Merekam tema 1/3 (Aurora)
+[14%] Merekam tema 1/3 (Aurora)
+[15%] Merekam tema 1/3 (Aurora)
+[16%] Merekam tema 1/3 (Aurora)
+[17%] Merekam tema 1/3 (Aurora)
+[18%] Merekam tema 1/3 (Aurora)
+[18%] Merekam tema 1/3 (Aurora)
+[19%] Merekam tema 1/3 (Aurora)
+[20%] Merekam tema 1/3 (Aurora)
+[21%] Merekam tema 1/3 (Aurora)
+[22%] Merekam tema 2/3 (Kinara) — jam virtual, tidak real-time
+[22%] Merekam tema 2/3 (Kinara)
+[23%] Merekam tema 2/3 (Kinara)
+[23%] Merekam tema 2/3 (Kinara)
+[24%] Merekam tema 2/3 (Kinara)
+[25%] Merekam tema 2/3 (Kinara)
+[26%] Merekam tema 2/3 (Kinara)
+[27%] Merekam tema 2/3 (Kinara)
+[28%] Merekam tema 2/3 (Kinara)
+[29%] Merekam tema 2/3 (Kinara)
+[30%] Merekam tema 2/3 (Kinara)
+[31%] Merekam tema 2/3 (Kinara)
+[32%] Merekam tema 2/3 (Kinara)
+[32%] Merekam tema 2/3 (Kinara)
+[33%] Merekam tema 2/3 (Kinara)
+[34%] Merekam tema 2/3 (Kinara)
+[35%] Merekam tema 2/3 (Kinara)
+[36%] Merekam tema 2/3 (Kinara)
+[37%] Merekam tema 2/3 (Kinara)
+[38%] Merekam tema 2/3 (Kinara)
+[38%] Merekam tema 3/3 (Aksara) — jam virtual, tidak real-time
+[38%] Merekam tema 3/3 (Aksara)
+[39%] Merekam tema 3/3 (Aksara)
+[40%] Merekam tema 3/3 (Aksara)
+[41%] Merekam tema 3/3 (Aksara)
+[42%] Merekam tema 3/3 (Aksara)
+[43%] Merekam tema 3/3 (Aksara)
+[44%] Merekam tema 3/3 (Aksara)
+[45%] Merekam tema 3/3 (Aksara)
+[46%] Merekam tema 3/3 (Aksara)
+[46%] Merekam tema 3/3 (Aksara)
+[47%] Merekam tema 3/3 (Aksara)
+[48%] Merekam tema 3/3 (Aksara)
+[49%] Merekam tema 3/3 (Aksara)
+[50%] Merekam tema 3/3 (Aksara)
+[51%] Merekam tema 3/3 (Aksara)
+[52%] Merekam tema 3/3 (Aksara)
+[53%] Merekam tema 3/3 (Aksara)
+[54%] Merekam tema 3/3 (Aksara)
+[54%] Merekam tema 3/3 (Aksara)
+[56%] Menyusun video — adegan 1/6
+[56%] Menyusun video — adegan 1/6
+[57%] Menyusun video — adegan 1/6
+[57%] Menyusun video — adegan 1/6
+[58%] Menyusun video — adegan 1/6
+[58%] Menyusun video — adegan 1/6
+[59%] Menyusun video — adegan 1/6
+[59%] Menyusun video — adegan 1/6
+[60%] Menyusun video — adegan 1/6
+[61%] Menyusun video — adegan 1/6
+[61%] Menyusun video — adegan 1/6
+[62%] Menyusun video — adegan 2/6
+[62%] Menyusun video — adegan 2/6
+[63%] Menyusun video — adegan 2/6
+[63%] Menyusun video — adegan 2/6
+[64%] Menyusun video — adegan 2/6
+[64%] Menyusun video — adegan 2/6
+[65%] Menyusun video — adegan 2/6
+[66%] Menyusun video — adegan 2/6
+[66%] Menyusun video — adegan 2/6
+[67%] Menyusun video — adegan 2/6
+[67%] Menyusun video — adegan 2/6
+[68%] Menyusun video — adegan 2/6
+[68%] Menyusun video — adegan 3/6
+[69%] Menyusun video — adegan 3/6
+[69%] Menyusun video — adegan 3/6
+[70%] Menyusun video — adegan 3/6
+[70%] Menyusun video — adegan 3/6
+[71%] Menyusun video — adegan 3/6
+[72%] Menyusun video — adegan 3/6
+[72%] Menyusun video — adegan 3/6
+[73%] Menyusun video — adegan 3/6
+[73%] Menyusun video — adegan 3/6
+[74%] Menyusun video — adegan 3/6
+[74%] Menyusun video — adegan 3/6
+[75%] Menyusun video — adegan 3/6
+[75%] Menyusun video — adegan 4/6
+[76%] Menyusun video — adegan 4/6
+[77%] Menyusun video — adegan 4/6
+[77%] Menyusun video — adegan 4/6
+[78%] Menyusun video — adegan 4/6
+[78%] Menyusun video — adegan 4/6
+[79%] Menyusun video — adegan 4/6
+[79%] Menyusun video — adegan 4/6
+[80%] Menyusun video — adegan 4/6
+[80%] Menyusun video — adegan 4/6
+[81%] Menyusun video — adegan 4/6
+[82%] Menyusun video — adegan 4/6
+[82%] Menyusun video — adegan 5/6
+[83%] Menyusun video — adegan 5/6
+[83%] Menyusun video — adegan 5/6
+[84%] Menyusun video — adegan 5/6
+[84%] Menyusun video — adegan 5/6
+[85%] Menyusun video — adegan 5/6
+[85%] Menyusun video — adegan 5/6
+[86%] Menyusun video — adegan 5/6
+[87%] Menyusun video — adegan 5/6
+[87%] Menyusun video — adegan 5/6
+[88%] Menyusun video — adegan 5/6
+[88%] Menyusun video — adegan 5/6
+[89%] Menyusun video — adegan 5/6
+[89%] Menyusun video — adegan 5/6
+[90%] Menyusun video — adegan 6/6
+[90%] Menyusun video — adegan 6/6
+[91%] Menyusun video — adegan 6/6
+[92%] Menyusun video — adegan 6/6
+[92%] Menyusun video — adegan 6/6
+[93%] Menyusun video — adegan 6/6
+[93%] Menyusun video — adegan 6/6
+[94%] Menyusun video — adegan 6/6
+[94%] Menyusun video — adegan 6/6
+[95%] Menyusun video — adegan 6/6
+[96%] Memasang suara
+[100%] Selesai — /var/www/clients/client0/web26/web/uploads/video-iklan/3efecb8a1f489c57/video.mp4 (36.1 dtk)
+{"ok":true,"file":"/var/www/clients/client0/web26/web/uploads/video-iklan/3efecb8a1f489c57/video.mp4","durasi":36.13333333333333,"adegan":[{"jenis":"hook","mulai":0,"dur":5.77},{"jenis":"tema","mulai":5.77,"dur":6.2},{"jenis":"tema","mulai":11.97,"dur":6.2},{"jenis":"tema","mulai":18.17,"dur":6.2},{"jenis":"fitur","mulai":24.37,"dur":6.73},{"jenis":"cta","mulai":31.1,"dur":5.03}]}

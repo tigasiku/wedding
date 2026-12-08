@@ -1,0 +1,1 @@
+{"tahap":"gagal","persen":0,"pesan":"ffmpeg tidak bisa dijalankan oleh pengguna ini (ffmpeg: ENOENT). Cari lokasinya dengan  which ffmpeg ffprobe  lalu isi VI_FFMPEG dan VI_FFPROBE (path lengkap) di includes/video_iklan_config.php. Bila belum terpasang: apt install ffmpeg.","waktu":1796492414830}

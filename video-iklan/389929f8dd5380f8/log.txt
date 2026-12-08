@@ -1,0 +1,3 @@
+Rencana adegan: hook=3.6s tema1=6.5s tema2=6.5s tema3=6.5s fitur=5.0s cta=4.8s | total 32.9 s
+[0%] gagal — Paket 'playwright' atau 'puppeteer' belum terpasang (npm i playwright, lalu npx playwright install chromium).
+GAGAL: Paket 'playwright' atau 'puppeteer' belum terpasang (npm i playwright, lalu npx playwright install chromium).

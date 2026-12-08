@@ -1,0 +1,21 @@
+Rencana adegan: hook=3.6s tema1=6.5s tema2=6.5s tema3=6.5s fitur=5.0s cta=4.8s | total 32.9 s
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+browserType.launch: Executable doesn't exist at /var/www/clients/client0/web26/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     npx playwright install                                 ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+    at bukaBrowser (/var/www/clients/client0/web26/web/tools/video-iklan/buat-video-iklan.mjs:95:76)
+    at async file:///var/www/clients/client0/web26/web/tools/video-iklan/buat-video-iklan.mjs:149:12 {
+  log: [],
+  name: 'Error'
+}
+
+Node.js v24.22.3

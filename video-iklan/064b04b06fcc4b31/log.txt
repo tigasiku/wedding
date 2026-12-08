@@ -1,0 +1,6 @@
+Rencana adegan: hook=3.6s tema1=6.5s tema2=6.5s tema3=6.5s tema4=6.5s fitur=5.0s cta=4.8s | total 39.4 s
+[5%] Merekam tema 1/4 (Golden Elegance) — jam virtual, tidak real-time
+[0%] gagal — putar-otomatis.js tidak bisa dimuat dari http://tigasiku.id (isi "putarJs" di job): page.addScriptTag: Error: Failed to load script at http://tigasiku.id/assets/js/putar-otomatis.js
+    at script.onerror (eval at evaluate (:370:30), <anonymous>:8:80)
+GAGAL: putar-otomatis.js tidak bisa dimuat dari http://tigasiku.id (isi "putarJs" di job): page.addScriptTag: Error: Failed to load script at http://tigasiku.id/assets/js/putar-otomatis.js
+    at script.onerror (eval at evaluate (:370:30), <anonymous>:8:80)

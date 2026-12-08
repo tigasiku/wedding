@@ -1,0 +1,23 @@
+Rencana adegan: hook=3.6s tema1=6.5s tema2=6.5s fitur=5.0s cta=4.8s | total 26.4 s
+[5%] Merekam tema 1/2 (Aruna Nusantara) — jam virtual, tidak real-time
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.screenshot: Timeout 30000ms exceeded.
+Call log:
+  - taking page screenshot
+  - waiting for fonts to load...
+  - fonts loaded
+
+    at tangkap (/var/www/clients/client0/web26/web/tools/video-iklan/buat-video-iklan.mjs:150:16)
+    at async file:///var/www/clients/client0/web26/web/tools/video-iklan/buat-video-iklan.mjs:175:13 {
+  log: [
+    '  - taking page screenshot',
+    '  - waiting for fonts to load...',
+    '  - fonts loaded'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.3
